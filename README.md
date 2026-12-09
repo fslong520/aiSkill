@@ -98,22 +98,6 @@ clawhub install <slug>
 
 ---
 
-### 🧰 通用工程
-
-| 目录 | Slug | 版本 | 简介 |
-|------|------|------|------|
-| git-pr-merge-main-first | `git-pr-merge-main-first` | 0.1.0 | 旧分支提 PR 前先把主干合进该分支，避免夹带无关 diff 与 stash 重复代码 |
-| git-squash-merged-detection | `git-squash-merged-detection` | 0.1.0 | 已合并分支判定：用「已并 PR 头分支名单 ∩ 远端分支」，不用 merge-base（squash/rebase 会漏判） |
-| git-fetch-silent-failure | `git-fetch-silent-failure` | 0.1.0 | fetch exit 0 ≠ 成功，须比对 ref 哈希；insteadOf 改写 URL 会绕过代理 |
-| git-branch-cleanup | `git-branch-cleanup` | 0.1.0 | --delete-branch 只删本地，远程需 push --delete + remote prune 收尾 |
-| debug-counterexample-first | `debug-counterexample-first` | 0.1.0 | 先构造反例验证逻辑再宣称通过，部分正确即存疑 |
-| debug-beyond-worst-case | `debug-beyond-worst-case` | 0.1.0 | 估超时勿只看最坏复杂度界，早退剪枝常差一个数量级，以实测为准 |
-| env-appimage-path-hijack | `env-appimage-path-hijack` | 0.1.0 | PATH 被 AppImage 运行时劫持致找不到 cc1plus，用 env -i 干净环境绕开 |
-| env-privilege-escalation | `env-privilege-escalation` | 0.1.0 | 提权类报错先 recall 既定偏好，统一走 pkexec，勿临时问人或发明绕法 |
-| memory-consolidation | `memory-consolidation` | 0.1.0 | 合并记忆必须逐条人工消歧并删除旧条目，纪律写进全局提示词常驻 |
-
----
-
 ## 技能结构
 
 每个技能目录包含：
